@@ -1,0 +1,12 @@
+[project]
+name = "dummy-auth-api"
+version = "1.0.0"
+description = "A dummy auth API for testing code reviewers"
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
